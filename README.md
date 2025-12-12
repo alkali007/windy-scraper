@@ -38,7 +38,7 @@ playwright install chromium
 ### 1. Navigate to the Root Directory
 Make sure you are in the top-level directory that contains `scrapy.cfg`, e.g.:
 ```bash
-cd windy
+cd windy-scraper
 ```
 
 ### 2. Run the Spider
